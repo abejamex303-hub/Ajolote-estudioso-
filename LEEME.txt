@@ -1,0 +1,32 @@
+AJOLOTE ESTUDIOSO — versión aventura y burbujas
+
+QUÉ INCLUYE
+- Conserva el organizador de tareas, pasos cortos, modo foco, pausas y ajustes de accesibilidad.
+- Modo juvenil (12 a 14 años): consignas breves, tono alentador y experiencia con menos estímulos.
+- Modo adulto: presentación más sobria y dificultad inicial, intermedia o avanzada.
+- Cuatro personajes seleccionables: ajolote, tortuga, zorro y rana. Cada uno tiene una ventaja dentro del juego.
+- Mapa con las lecciones del documento y 20 aventuras de progreso desbloqueable.
+- Minijuego match-3 real: intercambiá burbujas vecinas, juntá tres o más del mismo color, sumá puntos y completá el objetivo.
+- Cada aventura termina con una pregunta tomada de las lecciones generadas a partir del documento. Los errores no quitan vidas ni borran el progreso.
+- Generación de lecciones: solicita entre 4 y 10 lecciones según la extensión del texto, sin inventar contenido ni repetir preguntas para rellenar. Cada lección pide 3 preguntas de opción múltiple y 2 de verdadero/falso.
+- Guarda las tareas, el curso y el avance en el almacenamiento local del navegador.
+
+CÓMO PUBLICAR GRATIS
+1. Descomprimí el ZIP.
+2. Subí el contenido de la carpeta Ajolote-Estudioso a la raíz de tu repositorio de GitHub Pages (incluidos index.html, sw.js, manifest.webmanifest e íconos).
+3. Activá GitHub Pages desde Settings → Pages si todavía no está activo.
+4. Esperá a que termine el despliegue y abrí la dirección HTTPS en Chrome.
+
+CÓMO INSTALAR EN ANDROID
+1. Abrí la dirección HTTPS en Chrome.
+2. Menú de los tres puntos → Instalar aplicación o Agregar a pantalla principal.
+3. Abrila una vez con conexión para que se guarden los archivos. Luego el juego y los cursos ya creados funcionan sin conexión.
+
+QUÉ NECESITA INTERNET
+- Descargar por primera vez la biblioteca que permite leer PDF. Si no hay conexión, podés pegar el texto directamente.
+- Generar nuevas lecciones con una IA externa. La app no incluye una IA local ni envía el documento por sí sola: el modo puente permite copiar el pedido y pegar la respuesta de la IA que elijas.
+
+DATOS Y ACTUALIZACIONES
+- Las tareas, lecciones y progreso quedan guardados en el dispositivo. Borrar los datos del navegador puede borrarlos; conviene conservar el PDF original.
+- El service worker tiene una nueva versión de caché para evitar que el navegador siga mostrando la versión anterior. Después de actualizar el hosting, abrí la app con internet y recargala.
+- No se realizó una publicación automática en GitHub ni en WordPress: este ZIP contiene los archivos listos para subir.
